@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pariwar Bakery – Order Management System</title>
+  <meta name="description" content="Pariwar Bakery internal ordering system. Place and manage orders from all outlets to the factory." />
+  <meta name="theme-color" content="#F97316" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Favicon emoji -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍞</text></svg>" />
+</head>
+<body>
+
+<!-- =============================================
+     LOGIN PAGE
+     ============================================= -->
+<div id="login-page">
+  <div class="login-card">
+    <div class="login-logo">
+      <div class="logo-icon">🍞</div>
+      <h1>Pariwar Bakery</h1>
+      <p>Order Management System | ऑर्डर व्यवस्थापन प्रणाली</p>
+    </div>
+
+    <div class="login-form">
+      <div id="login-error" class="login-error"></div>
+
+      <div class="form-group">
+        <label for="login-username">Username</label>
+        <div class="input-wrap">
+          <span class="input-icon">👤</span>
+          <input
+            type="text"
+            id="login-username"
+            placeholder="Enter your username"
+            autocomplete="username"
+          />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="login-password">Password</label>
+        <div class="input-wrap">
+          <span class="input-icon">🔒</span>
+          <input
+            type="password"
+            id="login-password"
+            placeholder="Enter your password"
+            autocomplete="current-password"
+          />
+        </div>
+      </div>
+
+      <button class="btn-login" onclick="doLogin()">
+        Sign In →
+      </button>
+
+      <div class="login-credits" style="margin-top:28px;">
+        <div style="background:rgba(124,45,18,0.08);border:1px solid rgba(124,45,18,0.15);border-radius:10px;padding:14px 16px;text-align:left;font-size:0.78rem;line-height:1.7;">
+          <strong style="color:var(--brown);display:block;margin-bottom:6px;">🔑 Demo Credentials</strong>
+          <div>👑 Admin &nbsp;&nbsp;&nbsp;→ &nbsp;<code>admin</code> / <code>admin123</code></div>
+          <div>🏭 Manager → &nbsp;<code>manager1</code> / <code>mgr123</code></div>
+          <div>🏪 Employee → <code>emp1</code> / <code>emp123</code> &nbsp;<span style="opacity:0.6;">(emp1–emp5)</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =============================================
+     APP SHELL
+     ============================================= -->
+<div id="app-shell" style="display:none;">
+
+  <!-- Mobile Sidebar Toggle -->
+  <button class="sidebar-toggle" onclick="toggleSidebar()" aria-label="Toggle menu">☰</button>
+  <div id="sidebar-overlay" class="sidebar-overlay"></div>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="main-sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-brand">
+        <div class="brand-icon">🍞</div>
+        <div>
+          <div class="brand-name">Pariwar Bakery</div>
+          <div class="brand-sub">Order System</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sidebar-user">
+      <div class="sidebar-user-inner">
+        <div class="user-avatar" id="sb-avatar">??</div>
+        <div class="user-info">
+          <div class="user-name" id="sb-name">User Name</div>
+          <div class="user-role" id="sb-role">Role</div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav" id="sidebar-nav">
+      <!-- Populated by JS -->
+    </nav>
+
+    <div class="sidebar-footer">
+      <button class="btn-logout" onclick="doLogout()">
+        <span>🚪</span> Sign Out
+      </button>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <!-- Top Header -->
+    <header class="top-header">
+      <div class="page-title-bar">
+        <h2 id="page-title">Dashboard</h2>
+        <p id="page-sub">Welcome to Pariwar Bakery</p>
+      </div>
+      <div class="header-actions">
+        <div class="header-time" id="header-clock"></div>
+      </div>
+    </header>
+
+    <!-- Dynamic Content Area -->
+    <main class="content-area" id="content-area">
+      <!-- Rendered by JS -->
+    </main>
+  </div>
+
+</div>
+
+<!-- Scripts -->
+<script src="data.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>

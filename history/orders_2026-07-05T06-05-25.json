@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ORD-MR7E02H4-AZUK",
+    "employeeId": "u003",
+    "employeeName": "Priya Shinde",
+    "employeeNameMr": "प्रिया शिंदे",
+    "outlet": "Outlet 1 – Pune",
+    "items": [
+      {
+        "productId": "p001",
+        "nameEn": "Bread Loaf",
+        "nameMr": "ब्रेड लोफ",
+        "emoji": "🍞",
+        "qty": 1,
+        "price": 30,
+        "unit": "Piece"
+      },
+      {
+        "productId": "p002",
+        "nameEn": "Pav (6 pcs)",
+        "nameMr": "पाव (६ नग)",
+        "emoji": "🫓",
+        "qty": 1,
+        "price": 20,
+        "unit": "Pack"
+      }
+    ],
+    "totalAmount": 50,
+    "note": "",
+    "status": "pending",
+    "placedAt": "2026-07-05T06:05:14.248Z",
+    "dispatchedAt": null,
+    "receivedAt": null,
+    "managerId": null,
+    "managerName": null,
+    "challanNumber": null
+  },
+  {
+    "id": "ORD-MR7DW48F-JEHC",
+    "employeeId": "u003",
+    "employeeName": "Priya Shinde",
+    "employeeNameMr": "प्रिया शिंदे",
+    "outlet": "Outlet 1 – Pune",
+    "items": [
+      {
+        "productId": "p001",
+        "nameEn": "Bread Loaf",
+        "nameMr": "ब्रेड लोफ",
+        "emoji": "🍞",
+        "qty": 1,
+        "price": 30,
+        "unit": "Piece"
+      },
+      {
+        "productId": "p002",
+        "nameEn": "Pav (6 pcs)",
+        "nameMr": "पाव (६ नग)",
+        "emoji": "🫓",
+        "qty": 1,
+        "price": 20,
+        "unit": "Pack"
+      }
+    ],
+    "totalAmount": 50,
+    "note": "",
+    "status": "dispatched",
+    "placedAt": "2026-07-05T06:02:09.903Z",
+    "dispatchedAt": "2026-07-05T06:02:59.851Z",
+    "receivedAt": null,
+    "managerId": "u002",
+    "managerName": "Suresh Jadhav",
+    "challanNumber": "CH-MR7DX6RV"
+  }
+]

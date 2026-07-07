@@ -1,0 +1,65 @@
+[
+  {
+    "id": "u001",
+    "name": "Ramesh Patil",
+    "nameMr": "रमेश पाटील",
+    "role": "admin",
+    "outlet": "Factory",
+    "username": "admin",
+    "password": "admin123"
+  },
+  {
+    "id": "u002",
+    "name": "Suresh Jadhav",
+    "nameMr": "सुरेश जाधव",
+    "role": "manager",
+    "outlet": "Main Factory",
+    "username": "manager1",
+    "password": "mgr123"
+  },
+  {
+    "id": "u003",
+    "name": "Priya Shinde",
+    "nameMr": "प्रिया शिंदे",
+    "role": "employee",
+    "outlet": "Outlet 1 – Pune",
+    "username": "emp1",
+    "password": "emp123"
+  },
+  {
+    "id": "u004",
+    "name": "Amol Deshmukh",
+    "nameMr": "अमोल देशमुख",
+    "role": "employee",
+    "outlet": "Outlet 2 – Pimpri",
+    "username": "emp2",
+    "password": "emp123"
+  },
+  {
+    "id": "u005",
+    "name": "Sneha More",
+    "nameMr": "स्नेहा मोरे",
+    "role": "employee",
+    "outlet": "Outlet 3 – Kothrud",
+    "username": "emp3",
+    "password": "emp123"
+  },
+  {
+    "id": "u006",
+    "name": "Vijay Gaikwad",
+    "nameMr": "विजय गायकवाड",
+    "role": "employee",
+    "outlet": "Outlet 4 – Hadapsar",
+    "username": "emp4",
+    "password": "emp123"
+  },
+  {
+    "id": "u007",
+    "name": "Kavita Pawar",
+    "nameMr": "कविता पवार",
+    "role": "employee",
+    "outlet": "Outlet 5 – Wakad",
+    "username": "emp5",
+    "password": "emp123"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "name": "pariwar-bakery-order-system",
+  "version": "1.0.0",
+  "description": "Pariwar Bakery Internal Order Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "author": "Pariwar Bakery",
+  "license": "ISC"
+}

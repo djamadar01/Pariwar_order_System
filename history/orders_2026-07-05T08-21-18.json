@@ -1,0 +1,227 @@
+[
+  {
+    "id": "ORD-MR7IT4ND-B1L0",
+    "employeeId": "u003",
+    "employeeName": "Priya Shinde",
+    "employeeNameMr": "प्रिया शिंदे",
+    "outlet": "Outlet 1 – Pune",
+    "items": [
+      {
+        "productId": "p001",
+        "nameEn": "Bread Loaf",
+        "nameMr": "ब्रेड लोफ",
+        "emoji": "🍞",
+        "qty": 2,
+        "price": 30,
+        "unit": "Piece"
+      },
+      {
+        "productId": "p002",
+        "nameEn": "Pav (6 pcs)",
+        "nameMr": "पाव (६ नग)",
+        "emoji": "🫓",
+        "qty": 3,
+        "price": 20,
+        "unit": "Pack"
+      },
+      {
+        "productId": "p003",
+        "nameEn": "Bun",
+        "nameMr": "बन",
+        "emoji": "🥐",
+        "qty": 3,
+        "price": 8,
+        "unit": "Piece"
+      },
+      {
+        "productId": "p004",
+        "nameEn": "Rusk",
+        "nameMr": "रस्क",
+        "emoji": "🥨",
+        "qty": 5,
+        "price": 40,
+        "unit": "Pack"
+      },
+      {
+        "productId": "p005",
+        "nameEn": "Khari",
+        "nameMr": "खारी",
+        "emoji": "🥞",
+        "qty": 2,
+        "price": 25,
+        "unit": "Pack"
+      },
+      {
+        "productId": "p006",
+        "nameEn": "Cream Roll",
+        "nameMr": "क्रीम रोल",
+        "emoji": "🥐",
+        "qty": 4,
+        "price": 15,
+        "unit": "Piece"
+      },
+      {
+        "productId": "p007",
+        "nameEn": "Cake Slice",
+        "nameMr": "केक स्लाइस",
+        "emoji": "🍰",
+        "qty": 2,
+        "price": 50,
+        "unit": "Piece"
+      },
+      {
+        "productId": "p008",
+        "nameEn": "Cookies",
+        "nameMr": "कुकीज",
+        "emoji": "🍪",
+        "qty": 4,
+        "price": 60,
+        "unit": "Pack"
+      },
+      {
+        "productId": "p009",
+        "nameEn": "Muffin",
+        "nameMr": "मफिन",
+        "emoji": "🧁",
+        "qty": 1,
+        "price": 35,
+        "unit": "Piece"
+      },
+      {
+        "productId": "p010",
+        "nameEn": "Sandwich Loaf",
+        "nameMr": "सँडविच लोफ",
+        "emoji": "🍞",
+        "qty": 3,
+        "price": 45,
+        "unit": "Piece"
+      },
+      {
+        "productId": "p011",
+        "nameEn": "Croissant",
+        "nameMr": "क्रोसाँ",
+        "emoji": "🥐",
+        "qty": 2,
+        "price": 40,
+        "unit": "Piece"
+      },
+      {
+        "productId": "p012",
+        "nameEn": "Tart",
+        "nameMr": "टार्ट",
+        "emoji": "🥮",
+        "qty": 1,
+        "price": 30,
+        "unit": "Piece"
+      },
+      {
+        "productId": "p013",
+        "nameEn": "Donuts",
+        "nameMr": "डोनट",
+        "emoji": "🍩",
+        "qty": 1,
+        "price": 25,
+        "unit": "Piece"
+      },
+      {
+        "productId": "p014",
+        "nameEn": "Milk Bread",
+        "nameMr": "मिल्क ब्रेड",
+        "emoji": "🍞",
+        "qty": 2,
+        "price": 35,
+        "unit": "Piece"
+      },
+      {
+        "productId": "p015",
+        "nameEn": "Nan Khatai",
+        "nameMr": "नानखटाई",
+        "emoji": "🍘",
+        "qty": 3,
+        "price": 50,
+        "unit": "Pack"
+      }
+    ],
+    "totalAmount": 1319,
+    "note": "Jaldi bhejo",
+    "status": "pending",
+    "placedAt": "2026-07-05T08:19:48.553Z",
+    "dispatchedAt": null,
+    "receivedAt": null,
+    "managerId": null,
+    "managerName": null,
+    "challanNumber": null
+  },
+  {
+    "id": "ORD-MR7E02H4-AZUK",
+    "employeeId": "u003",
+    "employeeName": "Priya Shinde",
+    "employeeNameMr": "प्रिया शिंदे",
+    "outlet": "Outlet 1 – Pune",
+    "items": [
+      {
+        "productId": "p001",
+        "nameEn": "Bread Loaf",
+        "nameMr": "ब्रेड लोफ",
+        "emoji": "🍞",
+        "qty": 1,
+        "price": 30,
+        "unit": "Piece"
+      },
+      {
+        "productId": "p002",
+        "nameEn": "Pav (6 pcs)",
+        "nameMr": "पाव (६ नग)",
+        "emoji": "🫓",
+        "qty": 1,
+        "price": 20,
+        "unit": "Pack"
+      }
+    ],
+    "totalAmount": 50,
+    "note": "",
+    "status": "dispatched",
+    "placedAt": "2026-07-05T06:05:14.248Z",
+    "dispatchedAt": "2026-07-05T06:05:41.694Z",
+    "receivedAt": null,
+    "managerId": "u002",
+    "managerName": "Suresh Jadhav",
+    "challanNumber": "CH-MR7E0NNI"
+  },
+  {
+    "id": "ORD-MR7DW48F-JEHC",
+    "employeeId": "u003",
+    "employeeName": "Priya Shinde",
+    "employeeNameMr": "प्रिया शिंदे",
+    "outlet": "Outlet 1 – Pune",
+    "items": [
+      {
+        "productId": "p001",
+        "nameEn": "Bread Loaf",
+        "nameMr": "ब्रेड लोफ",
+        "emoji": "🍞",
+        "qty": 1,
+        "price": 30,
+        "unit": "Piece"
+      },
+      {
+        "productId": "p002",
+        "nameEn": "Pav (6 pcs)",
+        "nameMr": "पाव (६ नग)",
+        "emoji": "🫓",
+        "qty": 1,
+        "price": 20,
+        "unit": "Pack"
+      }
+    ],
+    "totalAmount": 50,
+    "note": "",
+    "status": "dispatched",
+    "placedAt": "2026-07-05T06:02:09.903Z",
+    "dispatchedAt": "2026-07-05T06:02:59.851Z",
+    "receivedAt": null,
+    "managerId": "u002",
+    "managerName": "Suresh Jadhav",
+    "challanNumber": "CH-MR7DX6RV"
+  }
+]
